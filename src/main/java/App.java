@@ -13,8 +13,8 @@ public class App {
     public static void main(String[] args) {
 
         final String host = "sandbox.smtp.mailtrap.io";
-        final String user = "dfd19d05d7e109";
-        final String pass = "9ba9e81eb58b03";
+        final String user = "*";
+        final String pass = "*";
 
         SmtpEmailService emailService = new SmtpEmailService(host, user, pass);
         EmailController emailController = new EmailController(emailService);
